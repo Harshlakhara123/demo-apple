@@ -1,0 +1,84 @@
+.gridSection {
+    padding: 12px;
+    background-color: var(--background);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    position: relative;
+    height: 500px;
+    background-color: #fbfbfd;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 50px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+@media (prefers-color-scheme: dark) {
+    .card {
+        background-color: #121212;
+    }
+}
+
+.card:hover {
+    /* highlight effect if needed */
+}
+
+.card.dark {
+    background-color: #000;
+    color: #fff;
+}
+
+.cardTitle {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.cardSubtitle {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.cardLinks {
+    font-size: 17px;
+    color: #0071e3;
+    display: flex;
+    gap: 16px;
+}
+
+.cardLinks a:hover {
+    text-decoration: underline;
+}
+
+.cardImagePlaceholder {
+    margin-top: auto;
+    width: 100%;
+    height: 300px;
+    background-color: #eee;
+    /* Placeholder for product image */
+    background-size: cover;
+    background-position: center;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        height: 400px;
+    }
+}
